@@ -1,0 +1,54 @@
+{
+  "Esteticas": [
+    {
+      "EstacaoAtendimento": "C1-P02",
+      "Ocupada": false,
+      "Nome": "Banho e Tosa Completo",
+      "Categoria": "Estética",
+      "AnoCriacao": 2019,
+      "CodigoServico": "7891000100011"
+    },
+    {
+      "EstacaoAtendimento": "C2-P01",
+      "Ocupada": false,
+      "Nome": "Hidratação de Pelos",
+      "Categoria": "Estética",
+      "AnoCriacao": 2022,
+      "CodigoServico": "7891000100035"
+    },
+    {
+      "EstacaoAtendimento": "C2-P04",
+      "Ocupada": false,
+      "Nome": "Tosa Higiênica",
+      "Categoria": "Estética",
+      "AnoCriacao": 2017,
+      "CodigoServico": "7891000100059"
+    },
+    {
+      "EstacaoAtendimento": "C3-P05",
+      "Ocupada": false,
+      "Nome": "Vacinação",
+      "Categoria": "Veterinário",
+      "AnoCriacao": 2018,
+      "CodigoServico": "7891000100066"
+    }
+  ],
+  "Hospedagens": [
+    {
+      "DataPrevistaSaida": "2026-12-25T00:00:00-03:00",
+      "VagasOcupadas": 0,
+      "Nome": "Hotelzinho Diária",
+      "Categoria": "Hospedagem",
+      "AnoCriacao": 2021,
+      "CodigoServico": "7891000100028"
+    },
+    {
+      "DataPrevistaSaida": "2027-01-09T00:00:00-03:00",
+      "VagasOcupadas": 0,
+      "Nome": "Hospedagem de Férias",
+      "Categoria": "Hospedagem",
+      "AnoCriacao": 2020,
+      "CodigoServico": "7891000100042"
+    }
+  ]
+}
